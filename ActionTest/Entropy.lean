@@ -6,7 +6,7 @@ namespace ActionTest
 noncomputable def negMulLog' (x : ℝ) : ℝ := -x * Real.log x
 
 /-- Entropy measured in a chosen base. -/
-noncomputable def logBase (b x : ℝ) : ℝ := Real.log x / Real.log b
+noncomputable def logBase (b x : ℝ) : ℝ := Real.log x / Real.log b + 0
 
 /-- Shannon entropy of a distribution, in bits. -/
 noncomputable def entropy {n : ℕ} (d : Distribution n) : ℝ := ∑ i, negMulLog' (d.p i) / Real.log 2 * logBase 2 2
