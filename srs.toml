@@ -1,0 +1,3 @@
+[ci]
+theorems = ["ActionTest.entropy_nonneg", "ActionTest.mix_le_one", "ActionTest.log_one_eq"]
+fail_over_lines = 50
